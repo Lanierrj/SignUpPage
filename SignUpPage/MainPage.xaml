@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SignUpPage.MainPage">
+
+    <ScrollView>
+        <Grid RowDefinitions="1*, Auto, Auto, Auto, Auto, Auto, Auto, 10*" ColumnDefinitions="1*, 4*, 1*">
+            <Entry x:Name="Username"
+                   Grid.Row="1" Grid.Column="1"
+                   Placeholder="Username"/>
+            <Entry x:Name="Emails"
+                   Grid.Row="2" Grid.Column="1"
+                   Placeholder="Email"/>
+            <Entry x:Name="Password"
+                   Grid.Row="3" Grid.Column="1"
+                   Placeholder="Password"/>
+            <Entry x:Name="Confirm"
+                   Grid.Row="4" Grid.Column="1"
+                   Placeholder="Confirm Password"/>
+            <Button x:Name="Input"
+                    Grid.Row="5" Grid.Column="1"
+                    Text="Sign Up"
+                    Clicked="Input_Clicked"/>
+            <Label x:Name="Error"
+                   Grid.Row="6" Grid.Column="1"/>
+        </Grid>
+    </ScrollView>
+
+</ContentPage>
